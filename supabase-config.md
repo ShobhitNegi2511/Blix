@@ -1,0 +1,3 @@
+# Supabase Setup Guide for Contact Form
+
+This file will help you set up Supabase to collect lead data from the form...

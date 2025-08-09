@@ -1,0 +1,3 @@
+# License
+
+This website template is licensed under the following terms...

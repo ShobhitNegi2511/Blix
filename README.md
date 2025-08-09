@@ -1,0 +1,3 @@
+# Blixe Media - Premium Business Website Template
+
+This is a modern, responsive, and animated one-page website for digital marketing agencies, freelancers, or small businesses...

@@ -1,0 +1,3 @@
+# 🚀 Deployment Guide
+
+This site is fully static. You can deploy it for FREE using these platforms...
